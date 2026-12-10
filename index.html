@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happyness Club KGEC — A Quiet Space to Breathe, Share, and Feel Heard</title>
+    <meta
+      name="description"
+      content="Happyness Club KGEC is a student-led mental wellbeing and inner happiness community at Kalyani Government Engineering College."
+    />
+    <link rel="icon" type="image/jpeg" href="assets/images/logo_hc.jpeg" />
+
+    <!-- Google Fonts: Fraunces (Display Serif) & Plus Jakarta Sans (Body & UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Compiled Tailwind CSS -->
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body id="top" class="bg-alabaster text-charcoal antialiased selection:bg-sage/25 selection:text-charcoal">
+    <!-- Section 1: Minimalist Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-alabaster/80 backdrop-blur-md border-b border-sand/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-8">
+        <div class="h-16 md:h-20 flex items-center justify-between gap-2 sm:gap-4">
+          <a
+            href="#top"
+            class="inline-flex items-center gap-2 sm:gap-3 text-charcoal hover:opacity-90 transition-opacity duration-300 min-w-0"
+          >
+            <img
+              src="assets/images/logo_hc.jpeg"
+              alt="Happyness Club KGEC Crest"
+              class="w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full object-cover border border-sand shrink-0"
+            />
+            <span class="font-serif text-[15px] sm:text-lg font-medium tracking-tight truncate">
+              Happyness Club KGEC
+            </span>
+          </a>
+
+          <nav aria-label="Primary navigation" class="flex items-center gap-4 md:gap-8 shrink-0">
+            <div class="hidden md:flex items-center gap-7 text-sm font-medium text-slate">
+              <a
+                href="#forum-divisions"
+                class="hover:text-charcoal transition-colors duration-300 ease-in-out"
+              >
+                Safe Spaces
+              </a>
+              <a
+                href="#about"
+                class="hover:text-charcoal transition-colors duration-300 ease-in-out"
+              >
+                About
+              </a>
+              <a
+                href="#leadership"
+                class="hover:text-charcoal transition-colors duration-300 ease-in-out"
+              >
+                Leadership
+              </a>
+            </div>
+
+            <a
+              href="#the-unspoken"
+              class="inline-flex items-center justify-center rounded-full bg-sage hover:bg-sage-hover text-sage-deep text-[11px] sm:text-sm font-semibold px-3 sm:px-5 py-2 sm:py-2.5 transition-all duration-300 ease-in-out whitespace-nowrap"
+            >
+              Share Anonymously
+            </a>
+          </nav>
+        </div>
+
+        <!-- Clean, uncluttered mobile anchor strip (no nested drawer) -->
+        <nav
+          aria-label="Mobile section links"
+          class="flex md:hidden items-center justify-center gap-6 py-2.5 border-t border-sand/50 text-xs font-medium text-slate"
+        >
+          <a href="#forum-divisions" class="hover:text-charcoal transition-colors duration-300">
+            Safe Spaces
+          </a>
+          <a href="#about" class="hover:text-charcoal transition-colors duration-300">
+            About
+          </a>
+          <a href="#leadership" class="hover:text-charcoal transition-colors duration-300">
+            Leadership
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Section 2: Hero Section -->
+      <section class="relative overflow-hidden py-24 md:py-32">
+        <!-- Subtle CSS-only slow-breathing organic radial gradient aura -->
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute inset-0 overflow-hidden"
+        >
+          <div
+            class="hero-aura-sage absolute left-[38%] top-[46%] w-[36rem] h-[36rem] md:w-[48rem] md:h-[48rem] rounded-full blur-3xl"
+          ></div>
+          <div
+            class="hero-aura-peach absolute left-[62%] top-[54%] w-[34rem] h-[34rem] md:w-[44rem] md:h-[44rem] rounded-full blur-3xl"
+          ></div>
+        </div>
+
+        <div class="relative max-w-3xl mx-auto px-5 sm:px-8 text-center">
+          <div
+            class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-linen border border-sand text-xs font-medium text-slate mb-8 shadow-ambient"
+          >
+            <span class="w-2 h-2 rounded-full bg-sage" aria-hidden="true"></span>
+            <span>Kalyani Government Engineering College</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl md:text-[3.35rem] font-medium leading-[1.16] tracking-tight text-charcoal">
+            A quiet space to breathe, share, and feel heard.
+          </h1>
+
+          <p class="mt-6 text-base sm:text-lg leading-relaxed text-slate max-w-2xl mx-auto">
+            Happyness Club KGEC is a student-led sanctuary dedicated to mental wellbeing, peer support, and finding inner calm amidst campus life.
+          </p>
+
+          <div class="mt-10 flex items-center justify-center">
+            <a
+              href="#forum-divisions"
+              class="inline-flex items-center gap-2.5 rounded-full bg-sage hover:bg-sage-hover text-sage-deep text-sm sm:text-base font-semibold px-7 py-3.5 transition-all duration-300 ease-in-out hover:-translate-y-0.5"
+            >
+              <span>Explore Safe Spaces</span>
+              <svg
+                class="w-4 h-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 5v14" />
+                <path d="m19 12-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Forum Divisions -->
+      <section
+        id="forum-divisions"
+        aria-labelledby="forum-divisions-heading"
+        class="py-20 md:py-28 scroll-mt-20"
+      >
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+          <div class="max-w-xl mx-auto text-center mb-12 md:mb-16">
+            <h2
+              id="forum-divisions-heading"
+              class="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-charcoal"
+            >
+              Safe Spaces to Share
+            </h2>
+            <p class="mt-4 text-base leading-relaxed text-slate">
+              Choose a space that fits what’s on your mind. Each opens a dedicated form.
+            </p>
+          </div>
+
+          <!-- Balanced 6-column bento grid: top 2 cards span 3 cols, bottom 3 cards span 2 cols -->
+          <div
+            id="forum-divisions-grid"
+            class="grid grid-cols-1 md:grid-cols-6 gap-5 md:gap-6"
+          >
+            <!-- Populated dynamically from config/forms.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: About the Club & Domains -->
+      <section
+        id="about"
+        aria-labelledby="about-heading"
+        class="py-20 md:py-28 scroll-mt-20"
+      >
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+          <div class="max-w-2xl mx-auto text-center">
+            <img
+              src="assets/images/logo_hc.jpeg"
+              alt="Happiness Club KGEC Official Emblem"
+              decoding="async"
+              class="w-16 h-16 rounded-full object-cover border border-sand mx-auto mb-6 shadow-ambient"
+            />
+            <h2
+              id="about-heading"
+              class="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-charcoal"
+            >
+              Nurturing Inner Calm on Campus
+            </h2>
+            <p class="mt-5 text-base sm:text-lg leading-relaxed text-slate">
+              Engineering campus life moves fast, and it is easy to feel overwhelmed in silence. Happyness Club KGEC exists to normalize open mental health conversations, offer gentle peer support, and remind every student that wellbeing matters just as much as achievement.
+            </p>
+          </div>
+
+          <div
+            id="club-domains-grid"
+            class="mt-14 md:mt-16 flex flex-wrap justify-center gap-5"
+          >
+            <!-- Populated dynamically from config/forms.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Leadership -->
+      <section
+        id="leadership"
+        aria-labelledby="leadership-heading"
+        class="py-20 md:py-28 scroll-mt-20"
+      >
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+          <div class="max-w-xl mx-auto text-center mb-12 md:mb-16">
+            <h2
+              id="leadership-heading"
+              class="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-charcoal"
+            >
+              Guided With Care
+            </h2>
+            <p class="mt-4 text-base leading-relaxed text-slate">
+              The faculty mentor and student convenors holding space for our community this academic year.
+            </p>
+          </div>
+
+          <!-- Faculty Coordinator Card -->
+          <div id="faculty-coordinator-card" class="mb-12 md:mb-14">
+            <!-- Populated dynamically from config/forms.js -->
+          </div>
+
+          <!-- Student Convenors -->
+          <div>
+            <h3 class="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-slate text-center mb-7">
+              Student Convenors &middot; Current Academic Year
+            </h3>
+            <div
+              id="student-convenors-grid"
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6"
+            >
+              <!-- Populated dynamically from config/forms.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="border-t border-sand py-14 md:py-16">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col items-center text-center gap-5">
+        <div class="inline-flex items-center gap-3">
+          <img
+            src="assets/images/logo_hc.jpeg"
+            alt="Happyness Club KGEC Logo"
+            decoding="async"
+            class="w-8 h-8 rounded-full object-cover border border-sand"
+          />
+          <span class="font-serif text-base font-medium text-charcoal">
+            Happyness Club &mdash; Kalyani Government Engineering College
+          </span>
+        </div>
+
+        <p class="font-serif italic text-base text-slate">
+          &ldquo;You don&rsquo;t have to carry it all alone.&rdquo;
+        </p>
+
+        <div id="footer-social-links" class="flex flex-wrap items-center justify-center gap-3 pt-1">
+          <!-- Populated dynamically from config/forms.js -->
+        </div>
+      </div>
+    </footer>
+
+    <!-- Configuration & Portal Scripts -->
+    <script src="config/forms.js"></script>
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

@@ -1,5 +1,5 @@
 /**
- * Happyness Club KGEC — Central Portal Configuration
+ * Happiness Club KGEC — Central Portal Configuration
  * ---------------------------------------------------
  * Edit this file to swap Google Form URLs, update leadership details,
  * or adjust club domains and social links without touching any HTML or CSS.
@@ -105,7 +105,7 @@ const LEADERSHIP = Object.freeze({
     name: 'Prof. Dwaipayan Ghosh',
     role: 'Faculty Coordinator',
     affiliation: 'Kalyani Government Engineering College',
-    photo: 'assets/images/dwaipayan_faculty.jpeg',
+    photo: 'dwaipayan_faculty.jpeg',
     photoPosition: 'object-top',
     email: 'dwaipghosh@gmail.com',
     linkedin: '',
@@ -114,7 +114,7 @@ const LEADERSHIP = Object.freeze({
     {
       name: 'Saswati Majumder',
       departmentYear: 'MCA, 2nd Year',
-      role: 'Convenor, Happyness Club KGEC',
+      role: 'Convenor, Happiness Club KGEC',
       photo: 'saswati.jpeg',
       photoPosition: 'object-[50%_42%]',
       initials: 'SM',
@@ -124,7 +124,7 @@ const LEADERSHIP = Object.freeze({
     {
       name: 'Avisikta Kundu',
       departmentYear: 'ME, 2nd Year',
-      role: 'Convenor, Happyness Club KGEC',
+      role: 'Convenor, Happiness Club KGEC',
       photo: 'avisikta.jpeg',
       photoPosition: 'object-[50%_38%]',
       initials: 'AK',
@@ -134,7 +134,7 @@ const LEADERSHIP = Object.freeze({
     {
       name: 'Swastik Sarkar',
       departmentYear: 'ECE, 3rd Year',
-      role: 'Convenor, Happyness Club KGEC',
+      role: 'Convenor, Happiness Club KGEC',
       photo: 'swastikS.jpeg',
       photoPosition: 'object-[50%_32%]',
       initials: 'SS',
@@ -144,8 +144,8 @@ const LEADERSHIP = Object.freeze({
     {
       name: 'Sristy Singh',
       departmentYear: 'ECE, 3rd Year',
-      role: 'Convenor, Happyness Club KGEC',
-      photo: 'sristi.jpeg', 
+      role: 'Convenor, Happiness Club KGEC',
+      photo: 'sristi.jpeg',
       photoPosition: 'object-top',
       initials: 'SrS',
       email: 'sristinesingh25@gmail.com',
@@ -157,7 +157,7 @@ const LEADERSHIP = Object.freeze({
 const SOCIAL_LINKS = Object.freeze([
   {
     label: 'Instagram',
-    href: 'Instagram: https://www.instagram.com/happinessclubkgec?evlk=NTVlZ2JjeXgzbmU0',
+    href: 'https://www.instagram.com/happinessclubkgec?evlk=NTVlZ2JjeXgzbmU0',
     icon: 'instagram',
   },
   {
@@ -172,7 +172,7 @@ const SOCIAL_LINKS = Object.freeze([
   },
 ]);
 
-window.HAPPYNESS_CONFIG = Object.freeze({
+window.HAPPINESS_CONFIG = Object.freeze({
   FORM_URLS,
   FORUM_DIVISIONS,
   CLUB_DOMAINS,

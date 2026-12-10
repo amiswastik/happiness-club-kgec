@@ -1,10 +1,10 @@
 {
-  "name": "happyness-club-kgec",
+  "name": "happiness-club-kgec",
   "version": "1.0.0",
   "private": true,
-  "description": "Official static web portal for Happyness Club KGEC",
+  "description": "Official static web portal for Happiness Club KGEC",
   "scripts": {
-    "build:css": "npx -y tailwindcss@3 -i ./src/input.css -o ./styles/main.css --minify",
-    "watch:css": "npx -y tailwindcss@3 -i ./src/input.css -o ./styles/main.css --watch"
+    "build:css": "npx -y tailwindcss@3 -i ./input.css -o ./main.css --minify",
+    "watch:css": "npx -y tailwindcss@3 -i ./input.css -o ./main.css --watch"
   }
 }
